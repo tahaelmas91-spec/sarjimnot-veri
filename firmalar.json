@@ -1,0 +1,706 @@
+{
+"zes": [
+"ZES",
+"zes"
+],
+"trugo": [
+"Trugo",
+"trugo"
+],
+"esarj": [
+"Eşarj",
+"esarj"
+],
+"wat-mobilite": [
+"WAT Mobilite",
+"wat"
+],
+"otopriz": [
+"OtoPriz",
+"otopriz"
+],
+"astorsarj": [
+"Astor Şarj",
+"astor"
+],
+"en-yakit": [
+"En Yakıt",
+"en-yakit"
+],
+"voltrun": [
+"Voltrun",
+"voltrun"
+],
+"ovolt": [
+"Ovolt",
+"ovolt"
+],
+"oncharge": [
+"Oncharge",
+"oncharge"
+],
+"otojet": [
+"Otojet",
+"otojet"
+],
+"5-sarj": [
+"5Şarj (Borusan EnBW)",
+"5sarj"
+],
+"d-charge": [
+"D-Charge",
+"d-charge"
+],
+"zeplin-car-rental": [
+"Zeplin Enerji",
+"zeplin"
+],
+"shell": [
+"Shell Recharge",
+"shell"
+],
+"k-sarj": [
+"K Şarj",
+"k-sarj"
+],
+"tuncmatik": [
+"Tunçmatik Charge",
+"tuncmatik"
+],
+"aostechnology": [
+"AOSTECHNOLOGY",
+null
+],
+"otowatt": [
+"Otowatt",
+"otowatt"
+],
+"beefull": [
+"Beefull",
+"beefull"
+],
+"aksa-sarj": [
+"Aksa Şarj",
+"aksa"
+],
+"mks-sarj": [
+"MKS-ŞARJ",
+null
+],
+"toger": [
+"TOGER",
+null
+],
+"cv-charging": [
+"CV Charging",
+"cv"
+],
+"miggo": [
+"MİGGO",
+null
+],
+"powersarj": [
+"Powerşarj",
+"powersarj"
+],
+"neva-sarj": [
+"Neva Şarj",
+"neva"
+],
+"asplus": [
+"ASPLUS",
+null
+],
+"voltgo": [
+"VOLTGO",
+null
+],
+"varr-tm": [
+"Varr TM",
+null
+],
+"green-science": [
+"GREEN SCIENCE",
+null
+],
+"solinved": [
+"Solinved",
+null
+],
+"pirim-gida-ve-mesrubat-san-ve-tic-ltd-sti": [
+"PİRİM GIDA VE MEŞRUBAT",
+null
+],
+"i-sarj": [
+"I-şarj",
+null
+],
+"sarjmatik": [
+"ŞarjMatik",
+null
+],
+"sarjon": [
+"ŞARJON",
+null
+],
+"acropol": [
+"ACROPOL",
+null
+],
+"adze": [
+"ADZE",
+null
+],
+"lumicle": [
+"LUMİCLE",
+null
+],
+"efish": [
+"Efish",
+null
+],
+"ss-sarjstop-guvenli-sarj-noktasi": [
+"ŞS ŞARJSTOP Güvenli Şarj Noktası",
+null
+],
+"sepas-akilli-cozumler-anonim-sirketi": [
+"Sepaş Akıllı Çözümler Anonim Şirketi",
+null
+],
+"solarsarj": [
+"Solarşarj",
+null
+],
+"e-power": [
+"Petrol Ofisi e-POwer",
+"petrol-ofisi"
+],
+"mycharge": [
+"MYCHARGE",
+null
+],
+"tora": [
+"Tora Şarj",
+"tora"
+],
+"biogreen": [
+"Biogreen",
+null
+],
+"onlife": [
+"OnLIFE",
+null
+],
+"rst-chargepoint": [
+"Rst ChargePoint",
+null
+],
+"onizsarj": [
+"Önizşarj",
+null
+],
+"wattarya": [
+"Wattarya",
+null
+],
+"tuvturk": [
+"TÜVTÜRK",
+"tuvturk"
+],
+"getacharge": [
+"Getacharge",
+null
+],
+"hizzlan-charge-n-drive": [
+"HIZZLAN Charge N'Drive",
+null
+],
+"voltup": [
+"VOLTUP",
+null
+],
+"checkpoint": [
+"CheckPoint",
+null
+],
+"evroad": [
+"Evroad",
+null
+],
+"greenwatt": [
+"Greenwatt",
+null
+],
+"fixcharge": [
+"Fixcharge",
+null
+],
+"epsis": [
+"EPSIS",
+null
+],
+"gotedygo": [
+"Gotedygo",
+null
+],
+"eka-enerji": [
+"EKA ENERJİ",
+null
+],
+"fast-go": [
+"Fast-Go",
+null
+],
+"gioev": [
+"GIOEV",
+null
+],
+"tesla": [
+"Tesla",
+"tesla"
+],
+"volti": [
+"Volti",
+null
+],
+"sarjtak": [
+"ŞARJTAK",
+null
+],
+"ekos": [
+"EKOS",
+null
+],
+"360-enerji": [
+"360° ENERJİ",
+null
+],
+"plug-drive": [
+"Plug&drive",
+null
+],
+"autovolt": [
+"AUTOVOLT",
+null
+],
+"electrise": [
+"Electrise",
+null
+],
+"aarcona": [
+"AARCONA",
+null
+],
+"solargize": [
+"SOLARGIZE",
+null
+],
+"monokon-elektrik": [
+"Monokon elektrik",
+null
+],
+"elaris": [
+"Elaris Elektrikli Araç Şarj Hizmetleri",
+null
+],
+"qc-quiksarj": [
+"QC QUIKŞARJ",
+null
+],
+"q-charge": [
+"Q Charge",
+null
+],
+"ctg-elektrik-anonim-sirketi": [
+"CTG ELEKTRİK",
+null
+],
+"tripy": [
+"Tripy",
+null
+],
+"ecobox": [
+"ECOBOX",
+null
+],
+"gsm-charge": [
+"GSM CHARGE",
+null
+],
+"b-charge": [
+"B-CHARGE",
+null
+],
+"gel-dol": [
+"GelDol",
+"geldol"
+],
+"e4-sarj": [
+"E4 ŞARJ",
+null
+],
+"kes": [
+"KES",
+null
+],
+"sky-world-solar-enerji": [
+"Sky World Solar Enerji",
+null
+],
+"turksarj": [
+"TÜRKŞARJ",
+null
+],
+"cns-solar-sarj": [
+"CNS Solar ŞARJ",
+null
+],
+"enerturk-rhg-enerji": [
+"Enertürk rhg enerji",
+null
+],
+"ecoconnect": [
+"ECOCONNECT",
+null
+],
+"dgdogusgida": [
+"Dgdoğuşgıda",
+null
+],
+"akmcharge": [
+"Akmcharge",
+null
+],
+"vizyoneks": [
+"VİZYONEKS",
+null
+],
+"erc-sistem": [
+"ERC SİSTEM",
+null
+],
+"multi-force": [
+"MULTI FORCE",
+null
+],
+"royal": [
+"ROYAL",
+null
+],
+"mithra-pod": [
+"MITHRA POD",
+null
+],
+"evbee": [
+"Evbee",
+null
+],
+"mypower": [
+"MYPOWER",
+null
+],
+"powerpay-by-metropolcard": [
+"Powerpay by metropolcard",
+null
+],
+"sarjplus": [
+"ŞARJPLUS",
+null
+],
+"power-elektronik-sanayi-ve-ticaret-limited-sirketi": [
+"POWER ELEKTRONİK",
+null
+],
+"mehmetcik-enerji-grubu": [
+"MEHMETÇİK ENERJİ GRUBU",
+null
+],
+"greendrive": [
+"Greendrive",
+null
+],
+"minus-energy": [
+"MINUS ENERGY",
+null
+],
+"bolgem-mobilite": [
+"BÖLGEM mobilite",
+null
+],
+"turuncu-muhendislik": [
+"Turuncu mühendislik",
+null
+],
+"teknus": [
+"Teknus",
+null
+],
+"tamsarj": [
+"TAMŞARJ",
+null
+],
+"evc-charge": [
+"EVC CHARGE",
+null
+],
+"pleco-advertise-charge": [
+"PLECO advertise.charge.",
+null
+],
+"interenergy-electric-charging-unit": [
+"INTERENERGY electric charging unit",
+null
+],
+"energy-enerjik": [
+"Energy enerjik",
+null
+],
+"vale": [
+"VALE",
+null
+],
+"orbit-enerji-hab-tek-san-ve-tic-a-s": [
+"ORBİT ENERJİ HAB. TEK.",
+null
+],
+"u-sarj": [
+"U-ŞARJ",
+null
+],
+"enh-sarj": [
+"ENH ŞARJ",
+null
+],
+"pluginn": [
+"Pluginn",
+null
+],
+"magic-line": [
+"MAGIC LINE",
+null
+],
+"celikler-enerji": [
+"ÇELİKLER ENERJİ",
+null
+],
+"ogulturk-pano": [
+"Oğultürk PANO",
+null
+],
+"sarjlan": [
+"ŞARJLAN",
+null
+],
+"karbon-notr-konya": [
+"Karbon Nötr Konya",
+null
+],
+"avrupa-sarj": [
+"AVRUPA ŞARJ",
+null
+],
+"bladeco": [
+"BLADECO",
+null
+],
+"ar-armaksis-ar-verdepunto": [
+"Ar armaksis ar verdepunto",
+null
+],
+"gerilim-enerji": [
+"GERİLİM ENERJİ",
+null
+],
+"autoll": [
+"AUTOLL",
+null
+],
+"arsima": [
+"ARSİMA",
+null
+],
+"swapp": [
+"SWAPP",
+null
+],
+"carbonage": [
+"Carbonage",
+null
+],
+"meis-charge": [
+"MEIS CHARGE",
+null
+],
+"sarjen": [
+"ŞARJEN",
+null
+],
+"sarjstart": [
+"ŞARJSTART",
+null
+],
+"ekosarj-en-ekonomik-en-ekolojik-sekil": [
+"Ekoşarj en ekonomik, en ekolojik şekil",
+null
+],
+"gezcar": [
+"GezCar",
+null
+],
+"qopuz-energy-proton-neutron": [
+"Qopuz Energy proton neutron",
+null
+],
+"sarjed-park": [
+"Şarjed Park",
+null
+],
+"windmark": [
+"Windmark",
+null
+],
+"g-charge": [
+"G-Charge",
+null
+],
+"promaster": [
+"PROMASTER",
+null
+],
+"wattreise": [
+"WATTREISE",
+null
+],
+"incharge-electric-vehicle-charging-systems": [
+"Incharge ELECTRIC VEHICLE CHARGING SYSTEMS",
+null
+],
+"obisarj": [
+"Obişarj",
+null
+],
+"myzco": [
+"MYZCO",
+null
+],
+"mercury": [
+"MERCURY",
+null
+],
+"energy-charging-operator-network-econ": [
+"ENERGY CHARGING OPERATOR NETWORK ECON",
+null
+],
+"telligrup": [
+"TELLİGRUP",
+null
+],
+"kofteci-yusuf": [
+"KÖFTECİ YUSUF",
+null
+],
+"ronesans-charger": [
+"RÖNESANS CHARGER",
+null
+],
+"sunlight": [
+"Sunlight",
+null
+],
+"acrobat": [
+"ACROBAT",
+null
+],
+"vilampo": [
+"Vilampo",
+null
+],
+"pilstop": [
+"PİLSTOP",
+null
+],
+"3a": [
+"3a",
+null
+],
+"spectrum-girisimcilik": [
+"Spectrum girişimcilik",
+null
+],
+"evsolt": [
+"EVSolt",
+null
+],
+"green-sarj-istasyonlari": [
+"GREEN ŞARJ İSTASYONLARI",
+null
+],
+"aktif-sarj": [
+"AKTİF ŞARJ",
+null
+],
+"fzyenergy": [
+"FZYENERGY",
+null
+],
+"krnenerji-sarj-istasyonlari": [
+"KRNENERJİ ŞARJ İSTASYONLARI",
+null
+],
+"e-mod-mobil-sarj-istasyonu": [
+"E-mod Mobil Şarj İstasyonu",
+null
+],
+"cavalier": [
+"Cavalier",
+null
+],
+"orkosarj": [
+"ORKOŞARJ",
+null
+],
+"porty": [
+"Porty",
+null
+],
+"b-force": [
+"B-FORCE",
+null
+],
+"fortis-enerji": [
+"FORTIS ENERJİ",
+null
+],
+"odeon-sarj": [
+"ODEON ŞARJ",
+null
+],
+"ekojet": [
+"Ekojet",
+null
+],
+"sarjpark-park-edin-sarj-edin": [
+"ŞARJPARK PARK EDİN ŞARJ EDİN",
+null
+],
+"tr-charge": [
+"TR CHARGE",
+null
+],
+"ecojet": [
+"Ecojet",
+null
+],
+"euroline": [
+"EuroLİNE",
+null
+],
+"charging-vehicles-cv": [
+"CV Charging",
+"cv"
+],
+"elaris-elektrikli-arac-sarj-hizmetleri": [
+"Elaris Elektrikli Araç Şarj Hizmetleri",
+null
+]
+}

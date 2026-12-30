@@ -1,0 +1,23 @@
+name: İstasyonları güncelle
+on:
+  schedule:
+    - cron: "23 1 * * *" # her gece 04.23 (Türkiye)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: guncelle
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 topla.py
+      - name: Kaydet
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "İstasyon listesi güncellendi"
+          git push
