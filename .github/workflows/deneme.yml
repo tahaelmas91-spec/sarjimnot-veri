@@ -13,8 +13,11 @@ jobs:
         run: |
           S=https://lisansws.epdk.gov.tr/services/bildirimPetrolAkaryakitFiyatlari
           UA="SarjimNotBot/1.0 (+https://sarjimnot.com)"
-          curl -sS -m 40 -A "$UA" "$S?xsd=xsd0.xsd" | head -c 1800; echo; sleep 2
-          sor() { curl -sS -m 90 -A "$UA" -H 'Content-Type: text/xml; charset=utf-8' -H 'SOAPAction: genelSorgu' -o "$3" -w "$1 $2 %{http_code} %{size_download}\n" --data "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:gen=\"http://genel.service.ws.epvys.g222.tubitak.gov.tr/\"><soapenv:Header/><soapenv:Body><gen:genelSorgu><sorguNo>$1</sorguNo><parametreler>$2</parametreler></gen:genelSorgu></soapenv:Body></soapenv:Envelope>" "$S.bildirimPetrolAkaryakitFiyatlariHttpSoap11Endpoint"; }
-          sor 72 34 a.xml; head -c 2500 a.xml; echo; sleep 5
-          sor 71 31/12/2026 b.xml; head -c 1500 b.xml; echo; grep -o '<Il>[^<]*' b.xml | sort | uniq -c | head -100
-          curl -sS -m 60 -A "$UA" -X GET -H 'Content-Type: application/json' --data '{"raporTarihi":"31/12/2026"}' -w '\nBULTEN %{http_code}\n' https://apigateway.epdk.gov.tr/petrolBayiSatisFiyatBulten | head -c 2500; echo
+          sor() { P=""; n=$1; shift; for x in "$@"; do P="$P<parametreler>$x</parametreler>"; done; curl -sS -m 90 -A "$UA" -H 'Content-Type: text/xml; charset=utf-8' -H 'SOAPAction: genelSorgu' -o c.xml -w "== $n $* %{http_code} %{size_download}\n" --data "<soapenv:Envelope xmlns:soapenv=\"http://schemas.xmlsoap.org/soap/envelope/\" xmlns:gen=\"http://genel.service.ws.epvys.g222.tubitak.gov.tr/\"><soapenv:Header/><soapenv:Body><gen:genelSorgu><sorguNo>$n</sorguNo>$P</gen:genelSorgu></soapenv:Body></soapenv:Envelope>" "$S.bildirimPetrolAkaryakitFiyatlariHttpSoap11Endpoint"; head -c 1300 c.xml | tail -c 1100; echo; sleep 4; }
+          sor 72 6
+          sor 72 06
+          sor 72 35
+          sor 72 31/12/2026 6
+          sor 72 6 31/12/2026
+          sor 72 34 31/12/2026
+          curl -sS -m 60 -A "$UA" -X GET -H 'Content-Type: application/json' --data '{"raporTarihi":"31.12.2026"}' -w '\nBULTEN %{http_code}\n' https://apigateway.epdk.gov.tr/petrolBayiSatisFiyatBulten | head -c 2500; echo
