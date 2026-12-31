@@ -1,0 +1,17 @@
+name: Yakıt servisi denemesi
+on:
+  push:
+    branches: [deneme-yakit]
+permissions:
+  contents: read
+jobs:
+  bak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Bak
+        run: |
+          S=https://lisansws.epdk.gov.tr/services/bildirimPetrolAkaryakitFiyatlari
+          UA="SarjimNotBot/1.0 (+https://sarjimnot.com)"
+          curl -sS -m 40 -A "$UA" -w '\nWSDL %{http_code}\n' "$S?wsdl" | head -c 5000; echo; sleep 3
+          curl -sS -m 40 -A "$UA" -w '\nSWAGGER %{http_code}\n' "https://apigateway.epdk.gov.tr/petrolBayiSatisFiyatBulten?swagger" | head -c 4000; echo
