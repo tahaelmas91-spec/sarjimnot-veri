@@ -1,0 +1,27 @@
+name: Yakıt fiyatlarını güncelle
+on:
+  schedule:
+    - cron: "47 4 * * *" # her sabah 07.47 (Türkiye)
+    - cron: "17 11 * * *" # öğleden sonra 14.17 (Türkiye)
+  push:
+    paths: [yakit.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: guncelle
+jobs:
+  yakit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 yakit.py
+      - name: Kaydet
+        run: |
+          git add yakit.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Yakıt fiyatları güncellendi"
+          git push
